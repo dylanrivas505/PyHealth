@@ -58,6 +58,7 @@ from .graph_torchvision_model import Graph_TorchvisionModel
 from .graphcare import GraphCare
 from .grasp import GRASP, GRASPLayer
 from .dipro import DiPro as DiPro
+from .camchex import CaMCheXMultiView, CaMCheXSingleView, ViewEncoder
 from .daft import DAFT as DAFT, DAFTBlock as DAFTBlock, DAFTLayer as DAFTLayer
 from .maestro import MAESTRO as MAESTRO
 from .medfuse import MedFuse, MedFuseLayer
